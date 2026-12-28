@@ -69,9 +69,6 @@ The first testbench also successfully passed all three simulation cases.
 
 Simulation evidence is stored in the `05_Evidence` directory.
 
-- `stage_2_three_test_cases.png`
-- `csv_validation.png`
-
 Detailed validation results are stored in `04_Validation/validation_results.csv`.
 
 
