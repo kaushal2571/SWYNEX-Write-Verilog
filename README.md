@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project implements a small synthesizable digital controller using Verilog HDL as part of the SWYNEX VLSI Design Internship – Task 2.
+This project implements a small synthesizable digital controller using Verilog HDL.
 
 The controller generates a digital output based on four input signals: Reset, Enable, Input A and Input B.
 
